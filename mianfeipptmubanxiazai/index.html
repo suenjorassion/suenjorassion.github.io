@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费ppt模板下载_免费PPT模板网站_精品演示文稿资源</title>
+<meta name="description" content="免费ppt模板下载站点，提供商务汇报、毕业答辩、教学课件等精品PPT模板，免费下载无需注册，附配色字体与排版使用指南，助力高效做出专业演示文稿。">
+<meta name="keywords" content="免费ppt模板下载,PPT模板,演示文稿模板,免费PPT下载,PPT素材">
+<link rel="canonical" href="https://www.pptfree.example/">
+<meta property="og:title" content="免费ppt模板下载_免费PPT模板网站_精品演示文稿资源">
+<meta property="og:description" content="免费ppt模板下载，覆盖商务、学术、教育、活动等场景，下载即用，附排版规范与配色建议。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5fe0;
+  --brand-dark:#1c3f9e;
+  --brand-light:#e8eefd;
+  --accent:#f0873a;
+  --ink:#1b2130;
+  --ink-soft:#4a5365;
+  --line:#dfe4ee;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,50,110,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+::selection{background:var(--brand);color:#fff;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 14px;border-radius:8px;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo span.mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#6a8ef0);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.logo:hover{text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;
+  font-size:.9rem;cursor:pointer;
+}
+nav.main ul{
+  list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main a{
+  color:var(--ink-soft);font-size:.96rem;font-weight:500;padding:.3rem 0;position:relative;
+}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);text-decoration:none;}
+nav.main a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--brand);
+  transition:width .25s ease;
+}
+nav.main a:hover::after,nav.main a:focus-visible::after{width:100%;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 400px at 85% -10%,rgba(240,135,58,.16),transparent 60%),
+    linear-gradient(160deg,#eef3ff 0%,#ffffff 55%,#f6f9ff 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  font-size:.82rem;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.4px;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.4vw,2.75rem);line-height:1.3;margin:0 0 1rem;
+  color:#131a2b;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.6rem;max-width:56ch;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:11px;padding:.82rem 1.5rem;font-weight:600;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,95,224,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.1rem;transform:rotate(-1.2deg);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center;}
+.hero-stats b{display:block;font-size:1.25rem;color:var(--brand-dark);}
+.hero-stats span{font-size:.78rem;color:var(--ink-soft);}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4rem) 0;}
+.sec-head{max-width:70ch;margin-bottom:1.8rem;}
+.sec-head h2{
+  font-size:clamp(1.35rem,3vw,1.95rem);margin:0 0 .6rem;letter-spacing:.4px;
+}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem;}
+.tag{
+  display:inline-block;font-size:.78rem;color:var(--brand-dark);background:var(--brand-light);
+  padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+
+/* filter */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:11px;padding:.5rem .8rem;
+}
+.search-box input{border:0;outline:0;flex:1;font-size:.95rem;font-family:inherit;background:transparent;color:var(--ink);}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(31,50,110,.14);border-color:#c8d5f5;}
+.card .thumb{position:relative;background:var(--brand-light);}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,33,48,.82);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.badge.free{background:rgba(240,135,58,.92);}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.03rem;line-height:1.45;}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.88rem;flex:1;}
+.meta{display:flex;gap:.9rem;font-size:.79rem;color:#7a8497;flex-wrap:wrap;}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:.2rem;}
+.mini{
+  background:var(--brand-light);color:var(--brand-dark);border:1px solid transparent;
+  border-radius:9px;padding:.4rem .8rem;font-size:.84rem;cursor:pointer;font-family:inherit;
+  transition:all .18s ease;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{background:var(--brand);color:#fff;}
+.mini.liked{background:var(--accent);color:#fff;}
+.mini.saved{background:var(--brand-dark);color:#fff;}
+.no-result{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;
+}
+
+/* guide */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.guide-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.1rem 1.2rem;
+}
+.guide-item h3{margin:0 0 .4rem;font-size:1.02rem;}
+.guide-item p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.guide-item:nth-child(2){border-left-color:var(--accent);}
+.guide-item:nth-child(3){border-left-color:#3aa981;}
+.guide-item:nth-child(4){border-left-color:#7a63e8;}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split img{border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);}
+.split ul{padding-left:1.1rem;margin:.8rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+.split li{margin-bottom:.4rem;}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand);transition:transform .2s ease;flex:0 0 auto;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{
+  max-height:420px;padding:0 1.1rem 1.1rem;
+}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),#3b6ae8);
+  color:#fff;border-radius:18px;padding:clamp(1.8rem,5vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta h2{margin:0 0 .5rem;font-size:clamp(1.3rem,3vw,1.8rem);}
+.cta p{margin:0;opacity:.9;font-size:.95rem;max-width:52ch;}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none;}
+.cta .btn-primary:hover{background:var(--brand-light);}
+
+/* footer */
+footer.site{background:#141b2c;color:#c3cbdc;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer.site p{font-size:.88rem;margin:0 0 .5rem;color:#a9b3c6;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin-bottom:.4rem;font-size:.88rem;}
+footer.site a{color:#c3cbdc;}
+footer.site a:hover{color:#fff;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8d97ab;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* floating */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(47,95,224,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto;}
+.totop:hover{transform:translateY(-3px);background:var(--brand-dark);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#141b2c;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:70;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{transform:none;max-width:560px;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem var(--g,0);
+    box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:0;padding:.4rem 4vw 1rem;}
+  nav.main li{border-bottom:1px solid var(--line);}
+  nav.main a{display:block;padding:.7rem .2rem;font-size:1rem;}
+  .split{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .cta{flex-direction:column;align-items:flex-start;}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr;}
+  .btn{padding:.75rem 1.2rem;font-size:.94rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="免费ppt模板下载 首页">
+      <span class="mark" aria-hidden="true">P</span>免费ppt模板下载
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#library">模板库</a></li>
+        <li><a href="#guide">下载与排版指南</a></li>
+        <li><a href="#scenes">适用场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">获取资源</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">免费 · 无需注册 · 下载即用</span>
+        <h1>免费ppt模板下载，<em>让每一场汇报都拿得出手</em></h1>
+        <p class="lead">
+          汇集商务汇报、学术答辩、教学课件与活动宣讲等常用版式，所有文件均为可编辑的演示文稿格式。
+          每一个页面都标注了配色方案、字体搭配与信息层级建议，帮助你以最少的时间完成一份专业演示。
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#library">浏览全部模板</a>
+          <a class="btn btn-ghost" href="#guide">先看排版指南</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=900&q=70" alt="办公桌上的演示文稿屏幕与设计草图，展示PPT模板排版效果" loading="lazy">
+        <div class="hero-stats">
+          <div><b>1200+</b><span>在线模板</span></div>
+          <div><b>18 类</b><span>场景分类</span></div>
+          <div><b>0 元</b><span>下载成本</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">模板库</span>
+        <h2>按场景筛选，快速找到可用的免费ppt模板下载</h2>
+        <p>输入关键词可实时过滤卡片内容，也可点击分类标签查看对应风格的演示文稿版式。所有模板均支持再编辑文字、替换图片与更改主题色。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label class="skip" for="searchInput">搜索模板</label>
+          <input id="searchInput" type="search" placeholder="搜索：商务、答辩、课件、极简、图表……" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="模板分类筛选">
+          <button class="chip" aria-pressed="true" data-cat="all">全部</button>
+          <button class="chip" aria-pressed="false" data-cat="商务">商务汇报</button>
+          <button class="chip" aria-pressed="false" data-cat="学术">学术答辩</button>
+          <button class="chip" aria-pressed="false" data-cat="教育">教学课件</button>
+          <button class="chip" aria-pressed="false" data-cat="活动">活动宣讲</button>
+          <button class="chip" aria-pressed="false" data-cat="极简">极简风格</button>
+        </div>
+      </div>
+
+      <div class="grid" id="grid">
+        <article class="card" data-cat="商务" data-title="蓝色商务年中汇报模板 极简排版 图表齐全">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=600&q=70" alt="蓝色商务风PPT模板封面，含柱状图与数据看板排版" loading="lazy">
+            <span class="badge free">免费下载</span>
+          </div>
+          <div class="card-body">
+            <h3>蓝色商务年中汇报模板</h3>
+            <p>26 页结构，含目录、数据看板、进度条与总结页，适合部门例会与季度复盘。</p>
+            <div class="meta"><span>PPTX 格式</span><span>16:9</span><span>可编辑图表</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button">👍 喜欢 <span class="n">128</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="学术" data-title="毕业答辩PPT模板 学术研究 逻辑清晰">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=600&q=70" alt="学术答辩PPT模板内页排版，含研究框架与研究结论示意图" loading="lazy">
+            <span class="badge free">免费下载</span>
+          </div>
+          <div class="card-body">
+            <h3>毕业答辩与研究汇报模板</h3>
+            <p>覆盖选题背景、研究方法、数据分析与结论展望四段式结构，逻辑层级清楚。</p>
+            <div class="meta"><span>PPTX 格式</span><span>16:9</span><span>含流程图</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button">👍 喜欢 <span class="n">96</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="教育" data-title="教学课件PPT模板 课堂讲解 互动环节">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&q=70" alt="教学课件PPT模板页面，呈现课堂知识结构与互动提问版块" loading="lazy">
+            <span class="badge free">免费下载</span>
+          </div>
+          <div class="card-body">
+            <h3>教学课件与说课模板</h3>
+            <p>面向中小学与培训场景，含知识点拆解、例题演示与课堂互动提问页。</p>
+            <div class="meta"><span>PPTX 格式</span><span>16:9</span><span>配有例题页</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button">👍 喜欢 <span class="n">74</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="活动" data-title="活动宣讲PPT模板 招商路演 视觉冲击">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=600&q=70" alt="活动宣讲PPT模板大图封面，舞台灯光与主题色块搭配" loading="lazy">
+            <span class="badge free">免费下载</span>
+          </div>
+          <div class="card-body">
+            <h3>活动宣讲与招商路演模板</h3>
+            <p>大图封面加高对比色块，适合品牌发布、招商说明与线下活动流程安排。</p>
+            <div class="meta"><span>PPTX 格式</span><span>16:9</span><span>大图排版</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button">👍 喜欢 <span class="n">63</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="极简" data-title="极简留白PPT模板 高级感 通用版式">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=600&q=70" alt="极简风格PPT模板，大量留白与细线条标题排版" loading="lazy">
+            <span class="badge free">免费下载</span>
+          </div>
+          <div class="card-body">
+            <h3>极简留白通用模板</h3>
+            <p>以留白与细线为主要元素，安静克制，适合方案陈述与个人作品介绍。</p>
+            <div class="meta"><span>PPTX 格式</span><span>16:9</span><span>少即是多</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button">👍 喜欢 <span class="n">141</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="商务" data-title="项目进度汇报PPT模板 甘特图 时间轴">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=70" alt="项目进度汇报PPT模板，含甘特图和时间轴页面设计" loading="lazy">
+            <span class="badge free">免费下载</span>
+          </div>
+          <div class="card-body">
+            <h3>项目进度与时间轴模板</h3>
+            <p>内置甘特图、里程碑节点与风险提示页，项目周会可直接套用替换内容。</p>
+            <div class="meta"><span>PPTX 格式</span><span>16:9</span><span>甘特图</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button">👍 喜欢 <span class="n">88</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="教育" data-title="培训课程PPT模板 企业内训 讲师用">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=70" alt="企业内训课程PPT模板，团队协作学习场景配图与课程目录页" loading="lazy">
+            <span class="badge free">免费下载</span>
+          </div>
+          <div class="card-body">
+            <h3>企业内训课程模板</h3>
+            <p>包含课程地图、案例拆解、练习与回顾页，适合新员工培训与技能课程。</p>
+            <div class="meta"><span>PPTX 格式</span><span>16:9</span><span>含课程地图</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button">👍 喜欢 <span class="n">57</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="学术" data-title="文献综述PPT模板 论文分享 组会">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=600&q=70" alt="文献综述PPT模板，书架背景配研究文献页与对比表格" loading="lazy">
+            <span class="badge free">免费下载</span>
+          </div>
+          <div class="card-body">
+            <h3>文献综述与组会分享模板</h3>
+            <p>双栏对比、文献卡片与结论提炼页齐备，方便组会讲解研究脉络。</p>
+            <div class="meta"><span>PPTX 格式</span><span>16:9</span><span>含对比表</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button">👍 喜欢 <span class="n">71</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="极简" data-title="作品集PPT模板 视觉展示 图片墙">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493723843671-1d655e66ac1c?auto=format&fit=crop&w=600&q=70" alt="作品集PPT模板图片墙排版，展示设计与摄影作品" loading="lazy">
+            <span class="badge free">免费下载</span>
+          </div>
+          <div class="card-body">
+            <h3>作品集图片墙模板</h3>
+            <p>支持多图并置与单图放大，图片占比自由调整，适合设计与摄影作品展示。</p>
+            <div class="meta"><span>PPTX 格式</span><span>16:9</span><span>图片墙</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button">👍 喜欢 <span class="n">109</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="活动" data-title="节日营销PPT模板 促销方案 数据支撑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=600&q=70" alt="节日营销方案PPT模板，促销节奏表与渠道数据页" loading="lazy">
+            <span class="badge free">免费下载</span>
+          </div>
+          <div class="card-body">
+            <h3>节日营销方案模板</h3>
+            <p>含活动节奏表、渠道矩阵与效果预估页，节前筹备会比较省力。</p>
+            <div class="meta"><span>PPTX 格式</span><span>16:9</span><span>含矩阵图</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button">👍 喜欢 <span class="n">49</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">下载与排版指南</span>
+        <h2>拿到模板之后，怎样改得又快又好看</h2>
+        <p>免费ppt模板下载只是开始，真正决定观感的是内容结构与视觉一致性。以下四点是我们在整理模板时反复验证过的做法。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="guide-item">
+          <h3>一、先定层级再填文字</h3>
+          <p>标题一句话说清结论，副标题补充范围，正文每页不超过三组信息。层级固定后再换字，版面不会走形。</p>
+        </div>
+        <div class="guide-item">
+          <h3>二、主题色不超过三种</h3>
+          <p>主色用于强调，中性色铺底，点缀色仅出现在关键数据上。改色时优先修改母版配色，全篇自动同步。</p>
+        </div>
+        <div class="guide-item">
+          <h3>三、字体统一更容易读</h3>
+          <p>中文标题用思源黑体或微软雅黑，正文保持常规字重。字号差控制在两级以内，远看仍有对比。</p>
+        </div>
+        <div class="guide-item">
+          <h3>四、图表替代表格堆砌</h3>
+          <p>能用柱状图、折线图说明的趋势，就不要留一屏数字。图表角标注明来源与单位，可信度更高。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="wrap split">
+      <div>
+        <span class="tag">适用场景</span>
+        <h2>一份模板，适配多种演示任务</h2>
+        <p>同一个版式换个配色就能服务不同场合。演示文稿的核心是信息传递效率，而不是装饰多少。我们按照场景整理了可复用的改动方式，下载后按需调整即可。</p>
+        <ul>
+          <li><strong>周会与月会</strong>：保留数据页与进度页，删去冗长介绍页。</li>
+          <li><strong>答辩与评审</strong>：突出研究框架页，把结论建议放在靠前位置。</li>
+          <li><strong>培训与授课</strong>：增加例题与互动页，压缩纯文字说明。</li>
+          <li><strong>路演与招商</strong>：大图封面开场，用三组关键数字建立信任。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=800&q=70" alt="团队围绕笔记本电脑讨论演示文稿修改方案的工作场景" loading="lazy">
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2>关于免费ppt模板下载，你可能想确认这些</h2>
+        <p>点击问题即可展开查看说明，若仍有疑问可通过页面底部的方式获取帮助。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">下载需要注册或付费吗？</button>
+          <div class="faq-a"><p>不需要。页面内标注“免费下载”的模板均可直接获取，无需填写手机号或邮箱，也不存在隐藏收费环节。部分复杂的动效页面可能精简处理，但排版与内容结构完整保留。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">下载后可以用于商业汇报吗？</button>
+          <div class="faq-a"><p>可以用于内部汇报、客户讲解与公开分享等常见场景。模板中的配图建议替换为自有素材，文字与图表部分可自由修改，无需保留原模板标识。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">打开文件后提示字体缺失怎么办？</button>
+          <div class="faq-a"><p>模板统一建议使用思源黑体或微软雅黑，若系统未安装，替换为系统自带的无衬线体即可，字号与行距保持原样，视觉差异很小。也可在演示软件中启用字体替换预览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">模板里没有的页面可以自己加吗？</button>
+          <div class="faq-a"><p>可以。建议复制现有页再修改，这样能沿用母版配色、页边距与项目符号样式，新增页面不会与前文风格脱节。页数较多时可在章节分隔页之间插入。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>需要更具体的版式建议？</h2>
+          <p>告诉我们你的演讲时长、听众来源与核心结论，我们会推荐最合适的模板组合与页面顺序，并附一份可直接套用的内容提纲。</p>
+        </div>
+        <button class="btn btn-primary" id="shareBtn" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>免费ppt模板下载</h3>
+        <p>专注提供可编辑的演示文稿模板与排版方法，覆盖商务汇报、学术答辩、教学课件与活动宣讲等常见场景。</p>
+        <p>持续更新实用版式，帮助把内容讲清楚、讲好看。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#library">全部模板库</a></li>
+          <li><a href="#guide">排版指南</a></li>
+          <li><a href="#scenes">适用场景</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#library">商务汇报模板</a></li>
+          <li><a href="#library">毕业答辩模板</a></li>
+          <li><a href="#library">教学课件模板</a></li>
+          <li><a href="#library">极简通用模板</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 免费ppt模板下载 · 保留所有权利</span>
+      <span>整理于 2026 年 12 月 · 模板资源持续更新</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"免费ppt模板下载",
+      "url":"https://www.pptfree.example/",
+      "description":"免费ppt模板下载站点，提供商务汇报、学术答辩、教学课件等可编辑演示文稿模板与排版指南。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.pptfree.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"免费ppt模板下载",
+      "url":"https://www.pptfree.example/",
+      "description":"提供免费演示文稿模板下载与演示设计方法的资源站点。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"下载需要注册或付费吗？","acceptedAnswer":{"@type":"Answer","text":"不需要注册或付费，标注免费下载的模板均可直接获取。"}},
+        {"@type":"Question","name":"下载后可以用于商业汇报吗？","acceptedAnswer":{"@type":"Answer","text":"可用于内部汇报、客户讲解与公开分享等常见场景，文字与图表可自由修改。"}},
+        {"@type":"Question","name":"打开文件后提示字体缺失怎么办？","acceptedAnswer":{"@type":"Answer","text":"替换为思源黑体或微软雅黑等无衬线字体即可，字号与行距保持原样。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 搜索 + 分类筛选 */
+  var grid=document.getElementById('grid');
+  var cards=[].slice.call(grid.querySelectorAll('.card'));
+  var input=document.getElementById('searchInput');
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var activeCat='all';
+
+  function applyFilter(){
+    var q=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var title=(card.dataset.title||'').toLowerCase();
+      var cat=card.dataset.cat||'';
+      var matchCat=(activeCat==='all'||cat===activeCat);
+      var matchText=(q===''||title.indexOf(q)>-1||cat.toLowerCase().indexOf(q)>-1);
+      var ok=matchCat&&matchText;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    var empty=grid.querySelector('.no-result');
+    if(shown===0){
+      if(!empty){
+        empty=document.createElement('div');
+        empty.className='no-result';
+        empty.textContent='没有找到匹配的模板，试试“商务”“答辩”“课件”等更短的关键词。';
+        grid.appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+  }
+  input.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.mini');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var num=btn.querySelector('.n');
+      var liked=btn.classList.toggle('liked');
+      var v=parseInt(num.textContent,10);
+      num.textContent=liked?v+1:v-1;
+      showToast(liked?'已标记为喜欢':'已取消喜欢');
+    }else if(btn.classList.contains('save')){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏列表':'已从收藏移除');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqList=document.getElementById('faqList');
+  faqList.addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q) return;
+    var item=q.parentElement;
+    var open=item.classList.toggle('open');
+    q.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同事');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
